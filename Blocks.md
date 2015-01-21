@@ -1,0 +1,1 @@
+Various blocks exist in the game. While not a lot of block types exist, you can register them with the Command. (Remember to add them to the selectlist.)
