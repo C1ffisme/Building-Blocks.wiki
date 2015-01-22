@@ -2,6 +2,6 @@ Building Blocks is not much of a game, but of something to tweak with. Download 
 
 # Pages to see
 
-[Blocks](https://github.com/C1ffisme/Building-Blocks/wiki/Blocks)
+![Block Icon](https://raw.githubusercontent.com/C1ffisme/Building-Blocks/master/textures/Grass.png) [Blocks](https://github.com/C1ffisme/Building-Blocks/wiki/Blocks)
 
-[Tools](https://github.com/C1ffisme/Building-Blocks/wiki/Tools)
+![Tool Icon](https://raw.githubusercontent.com/C1ffisme/Building-Blocks/master/textures/Pick_Wood.png) [Tools](https://github.com/C1ffisme/Building-Blocks/wiki/Tools)
