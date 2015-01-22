@@ -2,6 +2,4 @@ Tools are things that allow you to do certain things in survival mode. In creati
 
 Tools will appear as their pages (and code) are written.
 
-### Picks
-
-* 
+* [Picks](https://github.com/C1ffisme/Building-Blocks/wiki/Picks)
