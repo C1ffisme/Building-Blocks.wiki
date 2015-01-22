@@ -14,3 +14,4 @@ Various block pages will appear here when they are written.
 
 * [[Grass | https://github.com/C1ffisme/Building-Blocks/wiki/Grass]]
 * [[Stone and Ores | https://github.com/C1ffisme/Building-Blocks/wiki/Stone]]
+* [[Bricks | https://github.com/C1ffisme/Building-Blocks/wiki/Bricks]]
