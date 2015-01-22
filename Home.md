@@ -3,3 +3,4 @@ Building Blocks is not much of a game, but of something to tweak with. Download 
 # Pages to see
 
 [Blocks](https://github.com/C1ffisme/Building-Blocks/wiki/Blocks)
+[Tools](https://github.com/C1ffisme/Building-Blocks/wiki/Tools)
