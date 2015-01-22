@@ -1,1 +1,13 @@
 Various blocks exist in the game. While not a lot of block types exist, you can register them with the Command. (Remember to add them to the selectlist.)
+
+### Hardness
+
+Some blocks are harder than others. If you are in survival, you will need a pick to mine these.
+
+### Selectlist
+
+Although registering a block can be done, they have to be added to the selectlist before you can place them. _TODO_ : Instead of whitelisting blocks into the inventory, you could blacklist them out of the inventory.
+
+## Block Types
+
+Various block pages will appear here when they are written.
