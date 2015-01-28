@@ -18,3 +18,4 @@ Various block pages will appear here when they are written.
 * [[Doors | https://github.com/C1ffisme/Building-Blocks/wiki/Doors]]
 * [[TNT | https://github.com/C1ffisme/Building-Blocks/wiki/TNT]]
 * [[Cactus | https://github.com/C1ffisme/Building-Blocks/wiki/Cactus]]
+* [[Leaves and Saplings | https://github.com/C1ffisme/Building-Blocks/wiki/Leaves]]
