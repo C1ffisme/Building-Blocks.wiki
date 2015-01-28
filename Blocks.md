@@ -19,3 +19,4 @@ Various block pages will appear here when they are written.
 * [[TNT | https://github.com/C1ffisme/Building-Blocks/wiki/TNT]]
 * [[Cactus | https://github.com/C1ffisme/Building-Blocks/wiki/Cactus]]
 * [[Leaves and Saplings | https://github.com/C1ffisme/Building-Blocks/wiki/Leaves]]
+* [[Wood and Logs | https://github.com/C1ffisme/Building-Blocks/wiki/Wood]]
