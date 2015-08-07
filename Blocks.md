@@ -20,3 +20,4 @@ Various block pages will appear here when they are written.
 * [[Cactus | https://github.com/C1ffisme/Building-Blocks/wiki/Cactus]]
 * [[Leaves and Saplings | https://github.com/C1ffisme/Building-Blocks/wiki/Leaves]]
 * [[Wood and Logs | https://github.com/C1ffisme/Building-Blocks/wiki/Wood]]
+* [[Water | https://github.com/C1ffisme/Building-Blocks/wiki/Water]]
