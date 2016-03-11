@@ -6,7 +6,7 @@ Some blocks are harder than others. If you are in survival, you will need a pick
 
 ### Selectlist
 
-Although registering a block can be done, they have to be added to the selectlist before you can place them. _TODO_ : Instead of whitelisting blocks into the inventory, you could blacklist them out of the inventory.
+Although registering a block can be done, they have to be added to the selectlist before you can place them. _TODO : Instead of whitelisting blocks into the inventory, you could blacklist them out of the inventory._
 
 ## Block Types
 
